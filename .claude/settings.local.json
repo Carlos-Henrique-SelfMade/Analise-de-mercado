@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:www.instagram.com)",
+      "WebFetch(domain:sharonsantos.com.br)",
+      "WebFetch(domain:www.linkedin.com)",
+      "WebFetch(domain:www.adalbertogomesnoticias.com.br)",
+      "WebFetch(domain:www.tiktok.com)",
+      "WebFetch(domain:lp.convertedigital.com)"
+    ]
+  }
+}
